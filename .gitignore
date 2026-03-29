@@ -1,0 +1,17 @@
+# Binaries
+lightrag-go
+lightrag-go.exe
+*.test
+*.test.exe
+
+# IDE
+.idea/
+.vscode/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Data
+lightrag_graph.json
+tmp/
